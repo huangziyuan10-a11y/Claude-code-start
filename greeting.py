@@ -12,7 +12,7 @@ def main():
 
     # Print the greeting
     print(greeting)
-    print("Have two great day!")
+    print("Have a good day!")
 
 # This ensures main() only runs when the script is executed directly
 if __name__ == "__main__":

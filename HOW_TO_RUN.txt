@@ -1,0 +1,231 @@
+================================================================================
+                    HOW TO RUN THE PROGRAM - SIMPLE GUIDE
+================================================================================
+
+EVERY TIME YOU WANT TO USE THE PROGRAM, FOLLOW THESE STEPS:
+
+
+STEP 1: OPEN TERMINAL
+----------------------
+In VS Code: Press Ctrl + ` (Ctrl and backtick key)
+Or: Go to Terminal → New Terminal
+
+
+STEP 2: TYPE THIS COMMAND
+--------------------------
+cd "d:\Desktop\cloud code starter"
+
+Press ENTER
+
+
+STEP 3: RUN THE PROGRAM
+------------------------
+python jv_curve_analyzer.py
+
+Press ENTER
+
+
+STEP 4: CHOOSE MODE
+-------------------
+You'll see:
+
+   Select mode:
+     1. Batch Analysis (process multiple files, like MATLAB)
+     2. Single File Analysis + Modification
+     3. Exit
+
+Type: 1  (for batch mode - process all files)
+  OR
+Type: 2  (for single file - analyze one file)
+
+Press ENTER
+
+
+================================================================================
+                         IF YOU CHOSE MODE 1
+                        (Batch - All Files)
+================================================================================
+
+You'll be asked:
+
+Enter folder path:
+   Type or paste: D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+   Press ENTER
+
+Enter number of subcells:
+   Type: 4  (or your subcell number)
+   Press ENTER
+
+Enter subcell area (cm^2):
+   Type: 0.09  (or your area)
+   Press ENTER
+
+DONE! The program will:
+   - Process all .txt files
+   - Create Excel file: SolarCellAnalysisResults.xlsx
+
+
+================================================================================
+                         IF YOU CHOSE MODE 2
+                      (Single File + Modification)
+================================================================================
+
+You'll be asked:
+
+Enter file path:
+   Type or paste: D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  Must include the filename at the end!
+   Press ENTER
+
+Enter number of subcells:
+   Type: 4  (or your subcell number)
+   Press ENTER
+
+Enter subcell area (cm^2):
+   Type: 0.09  (or your area)
+   Press ENTER
+
+[Program shows original parameters]
+
+Modify curve? (y/n):
+   Type: n  (just analyze, don't modify)
+   OR
+   Type: y  (create improved version)
+   Press ENTER
+
+IF YOU TYPED "y":
+-----------------
+   Enter Voc increase (%):
+      Type: 5  (means +5%)
+      Press ENTER
+
+   Enter FF increase (%):
+      Type: 10  (means +10%)
+      Press ENTER
+
+   [Program shows modified parameters]
+
+   Plot curves? (y/n):
+      Type: y  (show graph)
+      OR
+      Type: n  (skip graph)
+      Press ENTER
+
+   Export modified data? (y/n):
+      Type: y  (save modified file)
+      OR
+      Type: n  (don't save)
+      Press ENTER
+
+DONE! Modified file saved with new name.
+
+
+================================================================================
+                           QUICK REFERENCE
+================================================================================
+
+COMPLETE EXAMPLE - MODE 1 (Batch):
+-----------------------------------
+Commands you type (in order):
+
+   cd "d:\Desktop\cloud code starter"
+   python jv_curve_analyzer.py
+   1
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+   4
+   0.09
+
+
+COMPLETE EXAMPLE - MODE 2 (Single File, No Modification):
+----------------------------------------------------------
+Commands you type (in order):
+
+   cd "d:\Desktop\cloud code starter"
+   python jv_curve_analyzer.py
+   2
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+   4
+   0.09
+   n
+   y
+   n
+
+
+COMPLETE EXAMPLE - MODE 2 (Single File, With Modification):
+------------------------------------------------------------
+Commands you type (in order):
+
+   cd "d:\Desktop\cloud code starter"
+   python jv_curve_analyzer.py
+   2
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+   4
+   0.09
+   y
+   5
+   10
+   y
+   y
+
+
+================================================================================
+                              TIPS
+================================================================================
+
+TIP 1: Copy-Paste File Paths
+   - Instead of typing long paths, copy them from File Explorer
+   - Right-click file → Copy as path (hold Shift)
+   - Paste into terminal
+
+TIP 2: Your Common Values
+   Write down your usual inputs:
+
+   My subcell number: _____ (usually 4)
+   My subcell area:   _____ (usually 0.09)
+   My data folder:    _____________________________
+
+TIP 3: Repeat Last Command
+   - Press UP ARROW in terminal to get previous command
+   - Useful for "python jv_curve_analyzer.py"
+
+TIP 4: Exit Anytime
+   - If you want to stop, type: 3
+   - Or press: Ctrl+C
+
+
+================================================================================
+                          TROUBLESHOOTING
+================================================================================
+
+Problem: "python is not recognized"
+Fix:     Make sure Python is installed
+         Try: py jv_curve_analyzer.py
+
+Problem: "No such file or directory"
+Fix:     Check you're in the right folder
+         Run: cd "d:\Desktop\cloud code starter"
+
+Problem: "ModuleNotFoundError"
+Fix:     Install packages first:
+         pip install -r requirements.txt
+
+Problem: "Permission denied"
+Fix:     You probably entered a folder instead of a file
+         For Mode 2, file path must end with .txt
+
+
+================================================================================
+                         FIRST TIME SETUP
+                        (Only do this once!)
+================================================================================
+
+First time using the program? Do this ONCE:
+
+   cd "d:\Desktop\cloud code starter"
+   pip install -r requirements.txt
+
+Then you can use the program normally (Steps 1-4 above)
+
+
+================================================================================

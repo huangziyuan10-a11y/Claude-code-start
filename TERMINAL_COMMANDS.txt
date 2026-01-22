@@ -1,0 +1,119 @@
+================================================================================
+           WHAT TO TYPE IN TERMINAL - SUPER SIMPLE VERSION
+================================================================================
+
+                             START HERE
+                                 |
+                                 v
+
+    ┌────────────────────────────────────────────────────┐
+    │  STEP 1: Go to correct folder                     │
+    │                                                    │
+    │  Type:  cd "d:\Desktop\cloud code starter"        │
+    │  Press: ENTER                                     │
+    └────────────────────────────────────────────────────┘
+                                 |
+                                 v
+    ┌────────────────────────────────────────────────────┐
+    │  STEP 2: Run the program                          │
+    │                                                    │
+    │  Type:  python jv_curve_analyzer.py               │
+    │  Press: ENTER                                     │
+    └────────────────────────────────────────────────────┘
+                                 |
+                                 v
+    ┌────────────────────────────────────────────────────┐
+    │  STEP 3: Choose mode                              │
+    │                                                    │
+    │  Type:  1  (for all files in folder)              │
+    │    OR   2  (for one file + modification)          │
+    │  Press: ENTER                                     │
+    └────────────────────────────────────────────────────┘
+                                 |
+                    ┌────────────┴────────────┐
+                    |                         |
+                    v                         v
+        ┌───────────────────┐     ┌───────────────────┐
+        │   IF YOU CHOSE    │     │   IF YOU CHOSE    │
+        │      MODE 1       │     │      MODE 2       │
+        └───────────────────┘     └───────────────────┘
+                    |                         |
+                    v                         v
+
+    MODE 1 INPUTS:                MODE 2 INPUTS:
+
+    Folder path:                  File path:
+    D:\Desktop\data\...           D:\Desktop\data\...\1.txt
+                                  (must end with .txt!)
+
+    Subcell number:               Subcell number:
+    4                             4
+
+    Subcell area:                 Subcell area:
+    0.09                          0.09
+
+    [DONE!]                       Modify? (y/n):
+    Excel file created            y  (or n)
+
+                                  If y:
+                                    Voc increase: 5
+                                    FF increase: 10
+                                    Plot: y
+                                    Export: y
+
+                                  [DONE!]
+                                  Modified file created
+
+
+================================================================================
+                        COPY-PASTE EXAMPLES
+================================================================================
+
+EXAMPLE 1: Analyze all files (batch mode)
+------------------------------------------
+Copy and paste these lines one by one:
+
+cd "d:\Desktop\cloud code starter"
+python jv_curve_analyzer.py
+
+Then type manually:
+1
+D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+4
+0.09
+
+
+EXAMPLE 2: Modify one file
+---------------------------
+Copy and paste these lines one by one:
+
+cd "d:\Desktop\cloud code starter"
+python jv_curve_analyzer.py
+
+Then type manually:
+2
+D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+4
+0.09
+y
+5
+10
+y
+y
+
+
+================================================================================
+                    EVERYDAY QUICK REFERENCE
+================================================================================
+
+Every time you want to use the program:
+
+1. Open terminal (Ctrl + `)
+2. Type: cd "d:\Desktop\cloud code starter"
+3. Type: python jv_curve_analyzer.py
+4. Answer the questions
+
+That's it!
+
+
+================================================================================
