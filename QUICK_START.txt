@@ -1,0 +1,154 @@
+================================================================================
+             J-V CURVE ANALYZER - QUICK START GUIDE
+================================================================================
+
+STEP 1: INSTALL
+---------------
+Open command prompt and run:
+    cd "d:\Desktop\cloud code starter"
+    pip install -r requirements.txt
+
+
+STEP 2: CHOOSE YOUR USE CASE
+-----------------------------
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ USE CASE A: I want to analyze ALL files in a folder (like MATLAB)  │
+└─────────────────────────────────────────────────────────────────────┘
+
+Run:
+    python jv_curve_analyzer.py
+
+Choose: 1
+
+Enter:
+    Folder path:     D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+    Subcells:        4
+    Area:            0.09
+
+Result:
+    → Excel file created: SolarCellAnalysisResults.xlsx
+    → Contains Voc, Jsc, FF, PCE for every .txt file
+
+
+┌─────────────────────────────────────────────────────────────────────┐
+│ USE CASE B: I want to create improved version of ONE device        │
+└─────────────────────────────────────────────────────────────────────┘
+
+Run:
+    python jv_curve_analyzer.py
+
+Choose: 2
+
+Enter:
+    File path:       D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+    Subcells:        4
+    Area:            0.09
+    Modify:          y
+    Voc increase:    5      (means +5%)
+    FF increase:     10     (means +10%)
+    Plot:            y      (shows comparison graph)
+    Export:          y      (saves modified data)
+
+Result:
+    → See before/after parameters
+    → See comparison plot
+    → Get modified file: 1_modified_Voc+5.0_FF+10.0.txt
+
+
+================================================================================
+                           COMMON QUESTIONS
+================================================================================
+
+Q: What values should I enter?
+A: Subcells = 4 (if 4 cells in series), Area = 0.09 (check your device)
+
+Q: What's a realistic modification?
+A: Voc: 2-5%, FF: 5-10% (conservative)
+   Voc: 5-10%, FF: 10-15% (optimistic research goal)
+
+Q: Can I use modified files with my MATLAB code?
+A: YES! The exported file has the exact same format as original data.
+
+Q: Where do I find results?
+A: Mode 1 → Excel in same folder as data
+   Mode 2 → Modified .txt file in same folder as original
+
+
+================================================================================
+                              FILES GUIDE
+================================================================================
+
+📄 jv_curve_analyzer.py      Main program (run this!)
+📄 TUTORIAL.md                Detailed step-by-step tutorial
+📄 README_jv_analyzer.md      Complete documentation
+📄 requirements.txt           Required Python packages
+📄 demo_script.py             Example code (if you want to automate)
+📄 test_analyzer.py           Test with your data
+
+
+================================================================================
+                            TROUBLESHOOTING
+================================================================================
+
+Problem: Module not found
+Fix:     pip install numpy matplotlib scipy pandas openpyxl
+
+Problem: No files found
+Fix:     Check folder path (copy-paste to avoid typos)
+
+Problem: Can't save Excel
+Fix:     Close Excel file first
+
+Problem: Numbers don't match MATLAB
+Fix:     Use same subcell_number and subcell_area as MATLAB
+
+
+================================================================================
+                              EXAMPLES
+================================================================================
+
+Example 1: Quick analysis of folder
+    python jv_curve_analyzer.py
+    → 1
+    → D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+    → 4
+    → 0.09
+    [Wait for Excel file]
+
+Example 2: Create optimized version
+    python jv_curve_analyzer.py
+    → 2
+    → D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+    → 4
+    → 0.09
+    → y (modify)
+    → 5 (Voc +5%)
+    → 10 (FF +10%)
+    → y (plot)
+    → y (export)
+    [Get modified file]
+
+Example 3: Use in your own Python script
+    from jv_curve_analyzer import JVCurveAnalyzer
+
+    analyzer = JVCurveAnalyzer('data.txt', subcell_number=4, subcell_area=0.09)
+    analyzer.modify_voc(5.0)
+    analyzer.modify_ff(10.0)
+    analyzer.plot_curves()
+    analyzer.export_data('modified.txt')
+
+
+================================================================================
+                           READY TO START!
+================================================================================
+
+Run this command to begin:
+
+    python jv_curve_analyzer.py
+
+Then follow the on-screen prompts!
+
+For detailed help, read: TUTORIAL.md
+
+================================================================================

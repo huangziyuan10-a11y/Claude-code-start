@@ -1,0 +1,7 @@
+# Perovskite Solar Cell J-V Curve Analyzer - Dependencies
+
+numpy>=1.20.0          # Numerical operations and array handling
+matplotlib>=3.3.0      # Plotting J-V and power curves
+scipy>=1.7.0           # Interpolation and curve fitting
+pandas>=1.3.0          # Data handling and Excel I/O
+openpyxl>=3.0.0        # Excel file format support

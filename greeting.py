@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
 """
-A simple greeting script
+A simple greeting script that demonstrates basic Python concepts.
 """
 
 def main():
-    # Store the user's name
-    name = "World"
+    # Get the user's name
+    name = input("What is your name? ")
 
-    # Create a greeting message
-    greeting = f"Hello, {name}!"
+    # Create a personalized greeting
+    greeting = f"Hello, {name}! Welcome to Python programming!"
 
-    # Print the greeting to the console
+    # Print the greeting
     print(greeting)
+    print("Have a good day!")
 
 # This ensures main() only runs when the script is executed directly
 if __name__ == "__main__":

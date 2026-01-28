@@ -1,0 +1,130 @@
+================================================================================
+              WHICH PATH DO I USE? - QUICK REFERENCE
+================================================================================
+
+
+MODE 1: BATCH ANALYSIS (Process ALL files in a folder)
+-------------------------------------------------------
+
+What you enter:  FOLDER PATH (no filename)
+
+Example:
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   Stop here! Don't add a filename!
+
+The program will automatically process:
+   - 1.txt
+   - 2.txt
+   - 3.txt
+   - ... all .txt files in that folder
+
+
+MODE 2: SINGLE FILE ANALYSIS (Process ONE specific file)
+---------------------------------------------------------
+
+What you enter:  FILE PATH (folder + filename)
+
+Example:
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   Must include the filename at the end!
+
+The program will process ONLY:
+   - 1.txt
+
+
+================================================================================
+                           COMMON MISTAKES
+================================================================================
+
+❌ WRONG - Using folder path in Mode 2:
+   Mode: 2 (Single file)
+   Path: D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+   Error: Permission denied (this is a folder!)
+
+✅ CORRECT - Using file path in Mode 2:
+   Mode: 2 (Single file)
+   Path: D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+   Success!
+
+✅ CORRECT - Using folder path in Mode 1:
+   Mode: 1 (Batch)
+   Path: D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+   Success! (processes all files)
+
+
+================================================================================
+                         HOW TO GET THE PATH
+================================================================================
+
+METHOD 1: Copy from File Explorer
+----------------------------------
+1. Open File Explorer
+2. Navigate to your file
+3. Click on the address bar
+4. Copy the path
+5. Add \filename.txt at the end
+
+   Example:
+   Copy:  D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+   Type:  D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+
+
+METHOD 2: Shift + Right-click on file
+--------------------------------------
+1. Navigate to your file in File Explorer
+2. Hold SHIFT and right-click on the file
+3. Select "Copy as path"
+4. Paste in the program (will include quotes, which is fine)
+
+   Example result:
+   "D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt"
+
+
+================================================================================
+                              QUICK TEST
+================================================================================
+
+Which mode and path should you use?
+
+Scenario 1: "I want to analyze file 1.txt only"
+Answer: Mode 2, Path: D:\...\2025.9.12\1.txt
+
+Scenario 2: "I want to analyze all files in the folder"
+Answer: Mode 1, Path: D:\...\2025.9.12
+
+Scenario 3: "I want to modify 1.txt and save a new version"
+Answer: Mode 2, Path: D:\...\2025.9.12\1.txt
+
+
+================================================================================
+                            FOLDER vs FILE
+================================================================================
+
+FOLDER PATH (directory):
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+                                                  ↑
+                                                  Ends with folder name
+
+FILE PATH (specific file):
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+                                                  ^^^^^^
+                                                  Ends with .txt filename
+
+
+================================================================================
+                          TRY IT YOURSELF
+================================================================================
+
+Your data is in:
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12\
+
+To analyze file "1.txt" in Mode 2, enter:
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12\1.txt
+
+To analyze all files in Mode 1, enter:
+   D:\Desktop\data\2025.9.12 solar cell\2025.9.12
+
+
+================================================================================
